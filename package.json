@@ -1,0 +1,1 @@
+{"name":"quarantine-solana","private":true,"displayName":"Quarantine","scripts":{"build":"./gradlew :app:assembleDebug","test":"./gradlew :app:testDebugUnitTest"}}

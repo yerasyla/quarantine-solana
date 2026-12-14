@@ -2,7 +2,7 @@
 
 **A client paid you 82,030 USDT in 2021. Their wallet was listed later. What does that mean for yours?** Quarantine helps people who get paid on Solana check a sender, trace a receipt and estimate how much value needs review. It keeps three questions separate. Is this address listed? Is there a reported connection? Which token accounts are frozen?
 
-[Download the Android APK](https://github.com/yerasyla/quarantine-solana/releases/download/v1.2.0/Quarantine-1.2.apk) · [Real addresses and receipts](TESTS.md) · [Long Tail Seeker track](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data/)
+[Download the Android APK](https://github.com/yerasyla/quarantine-solana/releases/download/v1.2.0/Quarantine-1.2.apk?download=1) · [Real addresses and receipts](TESTS.md) · [Long Tail Seeker track](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data/)
 
 <img src="docs/home.png" width="23%" alt="Wallet entry"> <img src="docs/exposure.png" width="23%" alt="Indirect exposure"> <img src="docs/frozen.png" width="23%" alt="Frozen balances and USD coverage"> <img src="docs/receipt.png" width="23%" alt="Listed sender and historical valuation">
 

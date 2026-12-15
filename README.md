@@ -1,14 +1,16 @@
 # Quarantine for Seeker
 
+**[Install Quarantine from the Solana dApp Store](https://quarantine-solana.web.app/store)** · Live on Seeker · v1.2.1
+
 **A client paid you 82,030 USDT in 2021. Their wallet was listed later. What does that mean for yours?** Quarantine helps people who get paid on Solana check a sender, trace a receipt and estimate how much value needs review. It keeps three questions separate. Is this address listed? Is there a reported connection? Which token accounts are frozen?
 
-[Watch the 84-second demo](https://youtu.be/2Y1z1dNRH3w) · [Download the Android APK](https://github.com/yerasyla/quarantine-solana/releases/download/v1.2.0/Quarantine-1.2.apk?download=1) · [Real addresses and receipts](TESTS.md) · [Long Tail Seeker track](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data/)
+[Watch the 84-second demo](https://youtu.be/2Y1z1dNRH3w) · [Download the original Long Tail APK (v1.2)](https://github.com/yerasyla/quarantine-solana/releases/download/v1.2.0/Quarantine-1.2.apk?download=1) · [Real addresses and receipts](TESTS.md) · [Long Tail Seeker track](https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data/)
 
 <img src="docs/home.png" width="23%" alt="Wallet entry"> <img src="docs/exposure.png" width="23%" alt="Indirect exposure"> <img src="docs/frozen.png" width="23%" alt="Frozen balances and USD coverage"> <img src="docs/receipt.png" width="23%" alt="Listed sender and historical valuation">
 
 ## First run
 
-1. Install the debug APK on Android 8 or later. For the signing flow use a compatible wallet on Seeker, or the official [Fake Wallet](https://github.com/solana-mobile/mobile-wallet-adapter/releases) on an Android emulator. No funds are required.
+1. On Seeker, install the store release and review the terms on first launch. For the original hackathon build, use the v1.2 APK on Android 8 or later. For the signing flow use a compatible wallet on Seeker, or the official [Fake Wallet](https://github.com/solana-mobile/mobile-wallet-adapter/releases) on an Android emulator. No funds are required.
 2. Tap **Connect my wallet**, authorize the connection, then tap **Sign message to verify**. Check the local verification result. Tap **Screen wallet** to request a live report.
 3. Under **Try it!**, open **Linked, not directly listed**. Compare the address check with the exposure signal, then scroll to holdings to see which balances can be priced. Tap **See the transfer** to inspect the 2021 payment. The later listing does not establish wrongdoing at payment time.
 4. Flag the receipt for local review. Open **Watch** to monitor a public receiving wallet on Android. Never send funds to demo addresses.

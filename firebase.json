@@ -1,1 +1,1 @@
-{"hosting":{"site":"quarantine-solana","public":"docs","ignore":["**/.DS_Store","**/node_modules/**"],"headers":[{"source":"/.well-known/assetlinks.json","headers":[{"key":"Content-Type","value":"application/json"}]}]}}
+{"hosting":{"site":"quarantine-solana","public":"docs","ignore":["**/.DS_Store","**/node_modules/**"],"headers":[{"source":"/.well-known/assetlinks.json","headers":[{"key":"Content-Type","value":"application/json"}]}],"rewrites":[{"source":"/store","destination":"/store.html"}]}}

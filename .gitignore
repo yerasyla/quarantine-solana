@@ -22,3 +22,6 @@ local.properties
 .env*
 !.env.example
 *.apk
+
+.firebase/
+firebase-debug.log*

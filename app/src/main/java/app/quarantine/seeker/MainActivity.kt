@@ -54,12 +54,34 @@ val demos=listOf(
  OutlinedTextField(s,set,fill,placeholder={Text(hint,fontSize=14.sp)},maxLines=3,shape=RoundedCornerShape(14.dp),textStyle=LocalTextStyle.current.copy(fontFamily=FontFamily.Monospace,fontSize=13.sp))
 }
 fun Activity.open(url:String){runCatching{startActivity(Intent(Intent.ACTION_VIEW,Uri.parse(url)))}}
+const val APP_SITE = "https://quarantine-solana.web.app/"
 class MainActivity:ComponentActivity(){
  override fun onCreate(savedInstanceState:Bundle?){
  super.onCreate(savedInstanceState);enableEdgeToEdge(statusBarStyle=androidx.activity.SystemBarStyle.dark(android.graphics.Color.TRANSPARENT))
  setContent{MaterialTheme(colorScheme=darkColorScheme(primary=lime,background=ink,surface=slate,onSurface=white)){
- Surface(Modifier.fillMaxSize(),color=ink){App()}
+ Surface(Modifier.fillMaxSize(),color=ink){
+  var accepted by remember { mutableStateOf(prefs.getBoolean("terms_20261215",false)) }
+  if(accepted) App() else Column(Modifier.safeDrawingPadding().verticalScroll(rememberScrollState()).padding(24.dp),verticalArrangement=Arrangement.spacedBy(16.dp)){
+   Tag("Solana • Quarantine")
+   Title("Before you start",32)
+   Copy("Review public Solana payments. Results are partial and may be outdated. Quarantine cannot freeze funds or determine legal status.",white)
+   Panel {
+    Title("What leaves your phone",20)
+    Copy("Live checks share public addresses and transaction identifiers with Solana RPC. PublicAML receives wallet addresses for live wallet reports and optional owner or mint checks. CoinGecko receives asset and time queries.")
+    Copy("Watch can check a public address in the background. Saved examples work offline. Wallet verification is optional and signs a message only.")
+   }
+   LegalLinks()
+   Copy("By tapping Agree and continue, you accept the Terms of Use and acknowledge the Privacy Policy.")
+   Action("Agree and continue"){ prefs.edit().putBoolean("terms_20261215",true).apply(); accepted=true }
+   Action("Exit",false){finish()}
+  }
+ }
  }}
+ }
+ @Composable fun LegalLinks(){
+  Action("Privacy Policy ↗",false){open(APP_SITE+"privacy.html")}
+  Action("Terms of Use ↗",false){open(APP_SITE+"terms.html")}
+  Copy("Yerasyl Amanbek · yeamanbek@gmail.com")
  }
  @Composable fun App(){
  val scope=rememberCoroutineScope()
@@ -188,6 +210,7 @@ class MainActivity:ComponentActivity(){
  }
  else->{
  Title("How checks work")
+ LegalLinks()
  Panel{Tag("01   /   Source");Copy("Solana mainnet RPC resolves the source and destination token accounts to their recorded owners. A fee payer is not necessarily a sender. Unknown owners stay unresolved.");Action("Solana RPC docs",false){open("https://solana.com/docs/rpc/http/gettransaction")}}
  Panel{Tag("02   /   Lists");Copy("Exact address matches only. Wallet checks also compare funded account addresses and token mints. The separate online mint button sends just the mint to PublicAML. A frozen account can have other causes. Three SOL addresses from the OFAC SDN list and supplemental comments, downloaded 14 Dec 2026. Static snapshot. No match does not certify funds. PublicAML has partial Solana coverage and may not have a record.");Action("View OFAC source",false){open("https://ofac.treasury.gov/sanctions-list-service")};Action("PublicAML documentation",false){open("https://publicaml.org/api/")}}
  Panel{Tag("03   /   Market data");Copy("Wallet reports price SOL, USDC and USDT using CoinGecko spot quotes. Transfers use historical USD observations. Estimates are market context only. No API key is stored in the app.");Action("Data provided by CoinGecko",false){open("https://www.coingecko.com/en/api")}}

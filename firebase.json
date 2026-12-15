@@ -1,0 +1,1 @@
+{"hosting":{"site":"quarantine-solana","public":"docs","ignore":["**/.DS_Store","**/node_modules/**"],"headers":[{"source":"/.well-known/assetlinks.json","headers":[{"key":"Content-Type","value":"application/json"}]}]}}

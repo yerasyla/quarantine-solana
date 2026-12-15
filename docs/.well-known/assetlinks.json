@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.quarantine.seeker",
+    "sha256_cert_fingerprints": ["81:3A:8F:AB:16:4F:E0:15:4C:CD:9E:4D:D2:BA:D2:27:C6:A4:11:8F:0F:BD:23:92:72:8F:EF:A7:BF:AD:2F:F7"]
+  }
+}]

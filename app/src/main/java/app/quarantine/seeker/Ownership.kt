@@ -30,7 +30,7 @@ internal fun verifyWalletProof(publicKey: ByteArray, challenge: ByteArray, paylo
 class Ownership(app: Application) : AndroidViewModel(app) {
     val dialogs = SeekerConnectDialogState()
     private val wallet = SeekerConnect(
-        SeekerConnectConfig(identity = DappIdentity("Quarantine", "https://github.com/yerasyla/quarantine-solana"),
+        SeekerConnectConfig(identity = DappIdentity("Quarantine", APP_SITE, "icon.png"),
             chain = "solana:mainnet"), MwaSeekerLink(app), SharedPreferencesAuthorizationCache(app), dialogs)
     var busy by mutableStateOf(false)
     var connected by mutableStateOf<String?>(null)
